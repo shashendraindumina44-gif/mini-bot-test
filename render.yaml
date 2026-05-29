@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: free-sc-mini
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB
+        value: Free_Mini
+      - key: OWNER_NUMBER
+        sync: false
+      - key: PORT
+        value: 8000

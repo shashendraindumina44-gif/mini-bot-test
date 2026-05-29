@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "functions": {
+    "api/code.js": { "maxDuration": 30 }
+  },
+  "routes": [
+    { "src": "/code", "dest": "/api/code.js" },
+    { "src": "/pair", "dest": "/public/index.html" },
+    { "src": "/", "dest": "/public/index.html" },
+    { "src": "/(.*)", "dest": "/public/$1" }
+  ]
+}
